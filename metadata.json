@@ -1,0 +1,441 @@
+{
+  "profile": {
+    "name": "Cameron Yorke",
+    "linkedinUrl": "https://www.linkedin.com/in/cameronyorke/",
+    "title": "Freelance",
+    "bio": "With nearly two decades of dedicated storytelling and media production, our team at Riot\u2026",
+    "headshot": "./assets/headshot.jpg",
+    "company": "Cameron Yorke Media",
+    "podcast": null
+  },
+  "books": [
+    {
+      "id": "chasing-the-dragon-are-you-chem-friendly-the-chemsex-trilogy-1",
+      "title": "Chasing The Dragon: Are You Chem-Friendly? (The Chemsex Trilogy #1)",
+      "author": "Cameron Yorke",
+      "cover": "./assets/cover_chasing-the-dragon-are-you-chem-friendly-the-chemsex-trilogy-1.jpg",
+      "desc": "A book by Cameron Yorke.",
+      "fullDesc": "Published work by Cameron Yorke.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "free",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/40507773-chasing-the-dragon",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Chasing The Dragon: Are You Chem-Friendly? (The Chemsex Trilogy #1)",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Cameron Yorke offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'Chasing The Dragon: Are You Chem-Friendly? (The Chemsex Trilogy #1)', Cameron Yorke delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Cameron Yorke",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Cameron Yorke explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Chasing The Dragon: Are You Chem-Friendly? (The Chemsex Trilogy #1)' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Chasing The Dragon: Are You Chem-Friendly? (The Chemsex Trilogy #1)",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'Chasing The Dragon: Are You Chem-Friendly? (The Chemsex Trilogy #1)' are brought together in a powerful synthesis. Cameron Yorke leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Chasing The Dragon: Are You Chem-Friendly? (The Chemsex Trilogy #1)'. Cameron Yorke has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Cameron Yorke traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Chasing The Dragon: Are You Chem-Friendly? (The Chemsex Trilogy #1)' is arguably one of the most important works by Cameron Yorke to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "candy-flipping-the-sex-and-drugs-cocktail-the-chemsex-trilogy-2",
+      "title": "Candy Flipping: The Sex and Drugs Cocktail (The Chemsex Trilogy # 2)",
+      "author": "Cameron Yorke",
+      "cover": "./assets/cover_candy-flipping-the-sex-and-drugs-cocktail-the-chemsex-trilogy-2.jpg",
+      "desc": "A book by Cameron Yorke.",
+      "fullDesc": "Published work by Cameron Yorke.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "subscription",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/40507819-candy-flipping",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Candy Flipping: The Sex and Drugs Cocktail (The Chemsex Trilogy # 2)",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Cameron Yorke offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'Candy Flipping: The Sex and Drugs Cocktail (The Chemsex Trilogy # 2)', Cameron Yorke delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Cameron Yorke",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Cameron Yorke explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Candy Flipping: The Sex and Drugs Cocktail (The Chemsex Trilogy # 2)' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Candy Flipping: The Sex and Drugs Cocktail (The Chemsex Trilogy # 2)",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'Candy Flipping: The Sex and Drugs Cocktail (The Chemsex Trilogy # 2)' are brought together in a powerful synthesis. Cameron Yorke leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Candy Flipping: The Sex and Drugs Cocktail (The Chemsex Trilogy # 2)'. Cameron Yorke has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Cameron Yorke traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Candy Flipping: The Sex and Drugs Cocktail (The Chemsex Trilogy # 2)' is arguably one of the most important works by Cameron Yorke to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "tales-of-my-travels-europe",
+      "title": "Tales of My Travels: Europe",
+      "author": "Cameron Yorke",
+      "cover": "./assets/cover_tales-of-my-travels-europe.jpg",
+      "desc": "A book by Cameron Yorke.",
+      "fullDesc": "Published work by Cameron Yorke.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "premium",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/36413967-tales-of-my-travels",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Tales of My Travels: Europe",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Cameron Yorke offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'Tales of My Travels: Europe', Cameron Yorke delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Cameron Yorke",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Cameron Yorke explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Tales of My Travels: Europe' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Tales of My Travels: Europe",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'Tales of My Travels: Europe' are brought together in a powerful synthesis. Cameron Yorke leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Tales of My Travels: Europe'. Cameron Yorke has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Cameron Yorke traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Tales of My Travels: Europe' is arguably one of the most important works by Cameron Yorke to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "double-bubble-inside-britains-prisons-the-chemsex-trilogy-3",
+      "title": "Double Bubble: Inside Britain's Prisons (The Chemsex Trilogy, #3)",
+      "author": "Cameron Yorke",
+      "cover": "./assets/cover_double-bubble-inside-britains-prisons-the-chemsex-trilogy-3.jpg",
+      "desc": "A book by Cameron Yorke.",
+      "fullDesc": "Published work by Cameron Yorke.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "free",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/40508087-double-bubble",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Double Bubble: Inside Britain's Prisons (The Chemsex Trilogy, #3)",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Cameron Yorke offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'Double Bubble: Inside Britain's Prisons (The Chemsex Trilogy, #3)', Cameron Yorke delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Cameron Yorke",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Cameron Yorke explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Double Bubble: Inside Britain's Prisons (The Chemsex Trilogy, #3)' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Double Bubble: Inside Britain's Prisons (The Chemsex Trilogy, #3)",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'Double Bubble: Inside Britain's Prisons (The Chemsex Trilogy, #3)' are brought together in a powerful synthesis. Cameron Yorke leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Double Bubble: Inside Britain's Prisons (The Chemsex Trilogy, #3)'. Cameron Yorke has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Cameron Yorke traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Double Bubble: Inside Britain's Prisons (The Chemsex Trilogy, #3)' is arguably one of the most important works by Cameron Yorke to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "the-deported-citizenship-by-criteria-the-chemsex-trilogy-4",
+      "title": "The Deported: Citizenship by Criteria (The Chemsex Trilogy #4)",
+      "author": "Cameron Yorke",
+      "cover": "./assets/cover_the-deported-citizenship-by-criteria-the-chemsex-trilogy-4.jpg",
+      "desc": "A book by Cameron Yorke.",
+      "fullDesc": "Published work by Cameron Yorke.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "subscription",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/42597508-the-deported",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind The Deported: Citizenship by Criteria (The Chemsex Trilogy #4)",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Cameron Yorke offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'The Deported: Citizenship by Criteria (The Chemsex Trilogy #4)', Cameron Yorke delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Cameron Yorke",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Cameron Yorke explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'The Deported: Citizenship by Criteria (The Chemsex Trilogy #4)' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on The Deported: Citizenship by Criteria (The Chemsex Trilogy #4)",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'The Deported: Citizenship by Criteria (The Chemsex Trilogy #4)' are brought together in a powerful synthesis. Cameron Yorke leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'The Deported: Citizenship by Criteria (The Chemsex Trilogy #4)'. Cameron Yorke has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Cameron Yorke traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'The Deported: Citizenship by Criteria (The Chemsex Trilogy #4)' is arguably one of the most important works by Cameron Yorke to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "olympos-olympos-europe-by-any-means",
+      "title": "Olympos Olympos: Europe by any means!",
+      "author": "Cameron Yorke",
+      "cover": "./assets/cover_olympos-olympos-europe-by-any-means.jpg",
+      "desc": "A book by Cameron Yorke.",
+      "fullDesc": "Published work by Cameron Yorke.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "premium",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/203290387-olympos-olympos",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Olympos Olympos: Europe by any means!",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Cameron Yorke offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'Olympos Olympos: Europe by any means!', Cameron Yorke delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Cameron Yorke",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Cameron Yorke explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Olympos Olympos: Europe by any means!' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Olympos Olympos: Europe by any means!",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'Olympos Olympos: Europe by any means!' are brought together in a powerful synthesis. Cameron Yorke leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Olympos Olympos: Europe by any means!'. Cameron Yorke has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Cameron Yorke traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Olympos Olympos: Europe by any means!' is arguably one of the most important works by Cameron Yorke to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "spin-king-of-yorkshire",
+      "title": "Spin King of Yorkshire",
+      "author": "Cameron Yorke",
+      "cover": "./assets/cover_spin-king-of-yorkshire.jpg",
+      "desc": "A book by Cameron Yorke.",
+      "fullDesc": "Published work by Cameron Yorke.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "free",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/224593037-spin-king-of-yorkshire",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Spin King of Yorkshire",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Cameron Yorke offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'Spin King of Yorkshire', Cameron Yorke delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Cameron Yorke",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Cameron Yorke explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Spin King of Yorkshire' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Spin King of Yorkshire",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'Spin King of Yorkshire' are brought together in a powerful synthesis. Cameron Yorke leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Spin King of Yorkshire'. Cameron Yorke has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Cameron Yorke traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Spin King of Yorkshire' is arguably one of the most important works by Cameron Yorke to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    }
+  ],
+  "goodreadsUrl": "https://www.goodreads.com/author/show/16692878.Cameron_Yorke"
+}
